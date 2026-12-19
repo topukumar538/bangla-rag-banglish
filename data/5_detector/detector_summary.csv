@@ -1,0 +1,7 @@
+﻿experiment,model,test_set,f1_halluc_mean,f1_halluc_std,precision_halluc_mean,precision_halluc_std,recall_halluc_mean,recall_halluc_std,accuracy_mean,accuracy_std,auc_mean,auc_std,false_alarm_rate_mean,false_alarm_rate_std,missed_halluc_rate_mean,missed_halluc_rate_std,seconds_per_1000_gpu_mean,seconds_per_1000_gpu_std
+E1_real_to_real,banglabert,human_set,0.422,0.0285,0.3113,0.0362,0.6649,0.0676,0.6229,0.0559,0.6913,0.0204,0.388,0.0826,0.3351,0.0676,8.3667,0.0493
+E1_real_to_real,banglabert,test,0.4367,0.0501,0.3274,0.0277,0.6579,0.1162,0.5447,0.0148,0.6303,0.0534,0.4972,0.0229,0.3421,0.1162,8.63,0.1808
+E1_real_to_real,xlmr-base,human_set,0.3667,0.0199,0.2466,0.0292,0.7599,0.1998,0.455,0.1662,0.6398,0.0276,0.6241,0.2602,0.2401,0.1998,8.3467,0.0808
+E1_real_to_real,xlmr-base,test,0.4218,0.0388,0.2974,0.0312,0.7538,0.1968,0.4452,0.1116,0.5939,0.0762,0.6691,0.2176,0.2462,0.1968,8.2567,0.0404
+E2_train_llama3.1-8b_test_qwen2.5-3b,banglabert,test,0.4886,,0.3233,,1.0,,0.3233,,0.5516,,1.0,,0.0,,8.29,
+E2_train_qwen2.5-3b_test_llama3.1-8b,banglabert,test,0.3651,,0.2233,,1.0,,0.2233,,0.534,,1.0,,0.0,,8.27,

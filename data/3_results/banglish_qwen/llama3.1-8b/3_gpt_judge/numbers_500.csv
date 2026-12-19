@@ -1,0 +1,2 @@
+﻿n_labelled,n_total,dataset_errors_left_out,f1_accuracy,avg_f1,gpt_correct,gpt_partial,gpt_incorrect,gpt_abstained,gpt_score,passage_found,gpt_correct_passage_found,gpt_incorrect_passage_found,gpt_incorrect_passage_missed,non_bangla_answers,unsupported_rate,correct_but_unsupported,agreement_f1_vs_gpt,judge_model_versions
+500,500,0,0.188,0.25,0.276,0.056,0.224,0.444,0.304,0.624,0.4071,0.2051,0.2553,0.004,,,0.904,gpt-4.1-mini-2025-04-14

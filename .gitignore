@@ -1,0 +1,13 @@
+project_config.json
+*.env
+.env
+*key*
+*secret*
+*.faiss
+*.npy
+gpt_batches/
+_work/
+*.tmp
+*.gsheet
+*.gdoc
+.ipynb_checkpoints/

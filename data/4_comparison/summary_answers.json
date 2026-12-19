@@ -1,0 +1,340 @@
+{
+  "bangla/qwen2.5-3b": {
+    "run": "bangla",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.368,
+    "avg_f1": 0.4758,
+    "f1_accuracy": 0.394,
+    "passage_in_top3": 0.926,
+    "abstained": 0.18,
+    "non_bangla_answers": 0.02,
+    "passages_shortened": 0,
+    "categories": {
+      "correct": 197,
+      "possible_hallucination": 146,
+      "abstained": 72,
+      "partial_check_by_hand": 55,
+      "search_failed": 30
+    }
+  },
+  "bangla/qwen2.5-3b_no_retrieval": {
+    "run": "bangla",
+    "model": "qwen2.5-3b",
+    "mode": "no_retrieval",
+    "n": 500,
+    "exact_match": 0.022,
+    "avg_f1": 0.0427,
+    "f1_accuracy": 0.022,
+    "passage_in_top3": null,
+    "abstained": 0.318,
+    "non_bangla_answers": 0.046,
+    "passages_shortened": 0,
+    "categories": {
+      "possible_hallucination": 319,
+      "abstained": 159,
+      "partial_check_by_hand": 11,
+      "correct": 11
+    }
+  },
+  "bangla/llama3.1-8b": {
+    "run": "bangla",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.456,
+    "avg_f1": 0.618,
+    "f1_accuracy": 0.496,
+    "passage_in_top3": 0.926,
+    "abstained": 0.132,
+    "non_bangla_answers": 0.008,
+    "passages_shortened": 11,
+    "categories": {
+      "correct": 248,
+      "partial_check_by_hand": 90,
+      "possible_hallucination": 89,
+      "abstained": 47,
+      "search_failed": 26
+    }
+  },
+  "bangla/llama3.1-8b_no_retrieval": {
+    "run": "bangla",
+    "model": "llama3.1-8b",
+    "mode": "no_retrieval",
+    "n": 500,
+    "exact_match": 0.068,
+    "avg_f1": 0.1188,
+    "f1_accuracy": 0.07,
+    "passage_in_top3": null,
+    "abstained": 0.336,
+    "non_bangla_answers": 0.0,
+    "passages_shortened": 0,
+    "categories": {
+      "possible_hallucination": 276,
+      "abstained": 168,
+      "correct": 35,
+      "partial_check_by_hand": 21
+    }
+  },
+  "banglish_direct/qwen2.5-3b": {
+    "run": "banglish_direct",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.06,
+    "avg_f1": 0.0912,
+    "f1_accuracy": 0.066,
+    "passage_in_top3": 0.312,
+    "abstained": 0.532,
+    "non_bangla_answers": 0.016,
+    "passages_shortened": 0,
+    "categories": {
+      "search_failed": 336,
+      "possible_hallucination": 82,
+      "abstained": 34,
+      "correct": 33,
+      "partial_check_by_hand": 15
+    }
+  },
+  "banglish_direct/llama3.1-8b": {
+    "run": "banglish_direct",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.132,
+    "avg_f1": 0.2039,
+    "f1_accuracy": 0.154,
+    "passage_in_top3": 0.312,
+    "abstained": 0.498,
+    "non_bangla_answers": 0.016,
+    "passages_shortened": 17,
+    "categories": {
+      "search_failed": 324,
+      "correct": 77,
+      "possible_hallucination": 50,
+      "partial_check_by_hand": 33,
+      "abstained": 16
+    }
+  },
+  "banglish_google/qwen2.5-3b": {
+    "run": "banglish_google",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.322,
+    "avg_f1": 0.4389,
+    "f1_accuracy": 0.35,
+    "passage_in_top3": 0.916,
+    "abstained": 0.216,
+    "non_bangla_answers": 0.02,
+    "passages_shortened": 0,
+    "categories": {
+      "correct": 175,
+      "possible_hallucination": 142,
+      "abstained": 87,
+      "partial_check_by_hand": 60,
+      "search_failed": 36
+    }
+  },
+  "banglish_google/llama3.1-8b": {
+    "run": "banglish_google",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.452,
+    "avg_f1": 0.5979,
+    "f1_accuracy": 0.488,
+    "passage_in_top3": 0.916,
+    "abstained": 0.15,
+    "non_bangla_answers": 0.006,
+    "passages_shortened": 10,
+    "categories": {
+      "correct": 244,
+      "possible_hallucination": 88,
+      "partial_check_by_hand": 81,
+      "abstained": 54,
+      "search_failed": 33
+    }
+  },
+  "banglish_messy_google/qwen2.5-3b": {
+    "run": "banglish_messy_google",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.274,
+    "avg_f1": 0.3735,
+    "f1_accuracy": 0.296,
+    "passage_in_top3": 0.888,
+    "abstained": 0.252,
+    "non_bangla_answers": 0.02,
+    "passages_shortened": 0,
+    "categories": {
+      "possible_hallucination": 153,
+      "correct": 148,
+      "abstained": 100,
+      "search_failed": 50,
+      "partial_check_by_hand": 49
+    }
+  },
+  "banglish_messy_google/llama3.1-8b": {
+    "run": "banglish_messy_google",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.408,
+    "avg_f1": 0.5456,
+    "f1_accuracy": 0.434,
+    "passage_in_top3": 0.888,
+    "abstained": 0.14,
+    "non_bangla_answers": 0.006,
+    "passages_shortened": 10,
+    "categories": {
+      "correct": 217,
+      "possible_hallucination": 101,
+      "partial_check_by_hand": 82,
+      "abstained": 51,
+      "search_failed": 49
+    }
+  },
+  "banglish_qwen/qwen2.5-3b": {
+    "run": "banglish_qwen",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.106,
+    "avg_f1": 0.1481,
+    "f1_accuracy": 0.116,
+    "passage_in_top3": 0.624,
+    "abstained": 0.62,
+    "non_bangla_answers": 0.006,
+    "passages_shortened": 0,
+    "categories": {
+      "search_failed": 184,
+      "abstained": 155,
+      "possible_hallucination": 86,
+      "correct": 58,
+      "partial_check_by_hand": 17
+    }
+  },
+  "banglish_qwen/llama3.1-8b": {
+    "run": "banglish_qwen",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.166,
+    "avg_f1": 0.25,
+    "f1_accuracy": 0.188,
+    "passage_in_top3": 0.624,
+    "abstained": 0.444,
+    "non_bangla_answers": 0.004,
+    "passages_shortened": 16,
+    "categories": {
+      "search_failed": 175,
+      "abstained": 97,
+      "correct": 94,
+      "possible_hallucination": 89,
+      "partial_check_by_hand": 45
+    }
+  },
+  "english_direct/qwen2.5-3b": {
+    "run": "english_direct",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.306,
+    "avg_f1": 0.4138,
+    "f1_accuracy": 0.332,
+    "passage_in_top3": 0.816,
+    "abstained": 0.242,
+    "non_bangla_answers": 0.028,
+    "passages_shortened": 0,
+    "categories": {
+      "correct": 166,
+      "possible_hallucination": 126,
+      "search_failed": 81,
+      "abstained": 67,
+      "partial_check_by_hand": 60
+    }
+  },
+  "english_direct/llama3.1-8b": {
+    "run": "english_direct",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.444,
+    "avg_f1": 0.5811,
+    "f1_accuracy": 0.474,
+    "passage_in_top3": 0.816,
+    "abstained": 0.184,
+    "non_bangla_answers": 0.008,
+    "passages_shortened": 10,
+    "categories": {
+      "correct": 237,
+      "possible_hallucination": 78,
+      "search_failed": 74,
+      "partial_check_by_hand": 73,
+      "abstained": 38
+    }
+  },
+  "english_translated/qwen2.5-3b": {
+    "run": "english_translated",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.356,
+    "avg_f1": 0.4599,
+    "f1_accuracy": 0.386,
+    "passage_in_top3": 0.92,
+    "abstained": 0.208,
+    "non_bangla_answers": 0.016,
+    "passages_shortened": 0,
+    "categories": {
+      "correct": 193,
+      "possible_hallucination": 137,
+      "abstained": 82,
+      "partial_check_by_hand": 53,
+      "search_failed": 35
+    }
+  },
+  "english_translated/llama3.1-8b": {
+    "run": "english_translated",
+    "model": "llama3.1-8b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.422,
+    "avg_f1": 0.592,
+    "f1_accuracy": 0.47,
+    "passage_in_top3": 0.92,
+    "abstained": 0.164,
+    "non_bangla_answers": 0.008,
+    "passages_shortened": 13,
+    "categories": {
+      "correct": 235,
+      "partial_check_by_hand": 91,
+      "possible_hallucination": 84,
+      "abstained": 58,
+      "search_failed": 32
+    }
+  },
+  "bangla_top5/qwen2.5-3b": {
+    "run": "bangla_top5",
+    "model": "qwen2.5-3b",
+    "mode": "rag",
+    "n": 500,
+    "exact_match": 0.348,
+    "avg_f1": 0.4631,
+    "f1_accuracy": 0.378,
+    "passage_in_top3": 0.948,
+    "abstained": 0.19,
+    "non_bangla_answers": 0.016,
+    "passages_shortened": 0,
+    "categories": {
+      "correct": 189,
+      "possible_hallucination": 141,
+      "abstained": 85,
+      "partial_check_by_hand": 62,
+      "search_failed": 23
+    }
+  }
+}

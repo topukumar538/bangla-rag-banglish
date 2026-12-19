@@ -1,0 +1,15 @@
+﻿question form,model,answers,shortened,CORRECT,PARTIAL,INCORRECT,ABSTAINED
+bangla,llama3.1-8b,500,11,5,2,2,2
+bangla,llama3.1-8b_no_retrieval,500,0,0,0,0,0
+banglish_direct,llama3.1-8b,500,17,3,1,6,7
+banglish_direct,qwen2.5-3b,500,0,0,0,0,0
+banglish_google,llama3.1-8b,500,10,7,2,1,0
+banglish_google,qwen2.5-3b,500,0,0,0,0,0
+banglish_messy_google,llama3.1-8b,500,10,6,2,2,0
+banglish_messy_google,qwen2.5-3b,500,0,0,0,0,0
+banglish_qwen,llama3.1-8b,500,16,2,1,2,11
+banglish_qwen,qwen2.5-3b,500,0,0,0,0,0
+english_direct,llama3.1-8b,500,10,3,2,2,3
+english_direct,qwen2.5-3b,500,0,0,0,0,0
+english_translated,llama3.1-8b,500,13,8,2,0,3
+english_translated,qwen2.5-3b,500,0,0,0,0,0

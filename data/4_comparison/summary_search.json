@@ -1,0 +1,102 @@
+{
+  "bangla_sample500": {
+    "run": "bangla",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.728,
+    "recall@3": 0.926,
+    "recall@5": 0.948,
+    "recall@10": 0.978,
+    "mrr@10": 0.829
+  },
+  "bangla_all": {
+    "run": "bangla",
+    "subset": "all",
+    "n": 2500,
+    "recall@1": 0.7472,
+    "recall@3": 0.9252,
+    "recall@5": 0.956,
+    "recall@10": 0.9764,
+    "mrr@10": 0.8393
+  },
+  "banglish_direct_sample500": {
+    "run": "banglish_direct",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.196,
+    "recall@3": 0.31,
+    "recall@5": 0.38,
+    "recall@10": 0.456,
+    "mrr@10": 0.2735
+  },
+  "banglish_google_sample500": {
+    "run": "banglish_google",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.702,
+    "recall@3": 0.916,
+    "recall@5": 0.938,
+    "recall@10": 0.974,
+    "mrr@10": 0.8103
+  },
+  "banglish_messy_google_sample500": {
+    "run": "banglish_messy_google",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.688,
+    "recall@3": 0.888,
+    "recall@5": 0.928,
+    "recall@10": 0.962,
+    "mrr@10": 0.7918
+  },
+  "banglish_qwen_sample500": {
+    "run": "banglish_qwen",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.444,
+    "recall@3": 0.624,
+    "recall@5": 0.674,
+    "recall@10": 0.75,
+    "mrr@10": 0.5454
+  },
+  "english_direct_sample500": {
+    "run": "english_direct",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.614,
+    "recall@3": 0.816,
+    "recall@5": 0.884,
+    "recall@10": 0.942,
+    "mrr@10": 0.7288
+  },
+  "english_translated_sample500": {
+    "run": "english_translated",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.71,
+    "recall@3": 0.92,
+    "recall@5": 0.938,
+    "recall@10": 0.97,
+    "mrr@10": 0.8125
+  },
+  "bangla_top5_sample500": {
+    "run": "bangla_top5",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.728,
+    "recall@3": 0.926,
+    "recall@5": 0.948,
+    "recall@10": 0.978,
+    "mrr@10": 0.829
+  },
+  "bangla_top5_all": {
+    "run": "bangla_top5",
+    "subset": "all",
+    "n": 2500,
+    "recall@1": 0.7472,
+    "recall@3": 0.9252,
+    "recall@5": 0.956,
+    "recall@10": 0.9764,
+    "mrr@10": 0.8393
+  }
+}

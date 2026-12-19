@@ -1,0 +1,15 @@
+﻿experiment,model,seed,test_set,threshold,seconds_per_1000_gpu,n,accuracy,precision_halluc,recall_halluc,f1_halluc,auc,false_alarm_rate,missed_halluc_rate
+E1_real_to_real,banglabert,42,test,0.1,6.5,566,0.7403,0.52,0.5098,0.5149,0.7359,0.1743,0.4902
+E1_real_to_real,banglabert,42,human_set,0.1,6.88,937,0.7919,0.4937,0.4041,0.4444,0.7448,0.1075,0.5959
+E1_real_to_real,banglabert,43,test,0.1,6.51,566,0.6908,0.4433,0.5621,0.4957,0.7084,0.2615,0.4379
+E1_real_to_real,banglabert,43,human_set,0.1,7.29,937,0.7972,0.5066,0.601,0.5498,0.7796,0.1519,0.399
+E1_real_to_real,banglabert,44,test,0.2,6.79,566,0.7703,0.5891,0.4967,0.539,0.7674,0.1283,0.5033
+E1_real_to_real,banglabert,44,human_set,0.2,6.81,937,0.8346,0.6508,0.4249,0.5141,0.7918,0.0591,0.5751
+E1_real_to_real,xlmr-base,42,test,0.1,7.89,566,0.2703,0.2703,1.0,0.4256,0.4526,1.0,0.0
+E1_real_to_real,xlmr-base,42,human_set,0.1,8.26,937,0.206,0.206,1.0,0.3416,0.4824,1.0,0.0
+E1_real_to_real,xlmr-base,43,test,0.1,8.39,566,0.2703,0.2703,1.0,0.4256,0.5867,1.0,0.0
+E1_real_to_real,xlmr-base,43,human_set,0.1,8.62,937,0.206,0.206,1.0,0.3416,0.5627,1.0,0.0
+E1_real_to_real,xlmr-base,44,test,0.45,8.25,566,0.2933,0.27,0.9477,0.4203,0.5319,0.9492,0.0523
+E1_real_to_real,xlmr-base,44,human_set,0.45,8.7,937,0.2433,0.2101,0.9689,0.3453,0.5969,0.9449,0.0311
+E2_train_llama3.1-8b_test_qwen2.5-3b,banglabert,42,test,0.1,6.94,266,0.6992,0.5714,0.2791,0.375,0.6406,0.1,0.7209
+E2_train_qwen2.5-3b_test_llama3.1-8b,banglabert,42,test,0.15,6.88,300,0.5,0.2732,0.7463,0.4,0.5882,0.5708,0.2537

@@ -1,0 +1,33 @@
+{
+  "fingerprint": "9ddd6d02e12a",
+  "settings": {
+    "run": "banglish_messy_google",
+    "question_col": "question_messy_converted",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "load_4bit": false,
+    "mode": "rag",
+    "system_prompt": "You answer questions using only the given passages. Reply in Bangla with a short answer, a few words only. If the passages do not contain the answer, reply: জানি না",
+    "embed_model": "BAAI/bge-m3",
+    "passages_hash": "43b6dd8a3d8113b3",
+    "top_k": 3,
+    "max_new_tokens": 64,
+    "sample_size": 500,
+    "seed": 42
+  },
+  "environment": {
+    "gpu": "Tesla T4",
+    "libraries": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "sentence-transformers": "5.7.0",
+      "faiss-cpu": "1.16.1",
+      "bitsandbytes": "0.51.0",
+      "accelerate": "1.16.0",
+      "datasets": "5.0.1",
+      "openai": "2.54.0",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6"
+    },
+    "saved_at_utc": "2026-12-11T19:46:01+00:00"
+  }
+}

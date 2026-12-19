@@ -1,0 +1,2 @@
+﻿judge,items,chat_length,verdicts_changed,accuracy_separate,accuracy_long_chat,mcnemar_p,halluc_rate_separate,halluc_rate_long_chat
+gpt-4.1-mini,100,10,0.03,0.95,0.94,1.0,0.11,0.12

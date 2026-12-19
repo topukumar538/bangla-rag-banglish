@@ -1,0 +1,29 @@
+Condition,Model,Metric,Difference (points),Holm p,Significant
+bangla (no retrieval),llama3.1-8b,correct,-48.0,<0.001,yes
+bangla (no retrieval),llama3.1-8b,incorrect,29.8,<0.001,yes
+bangla (no retrieval),qwen2.5-3b,correct,-46.8,<0.001,yes
+bangla (no retrieval),qwen2.5-3b,incorrect,38.8,<0.001,yes
+banglish_direct,llama3.1-8b,correct,-45.4,<0.001,yes
+banglish_direct,llama3.1-8b,incorrect,13.6,<0.001,yes
+banglish_direct,qwen2.5-3b,correct,-42.2,<0.001,yes
+banglish_direct,qwen2.5-3b,incorrect,11.0,<0.001,yes
+banglish_google,llama3.1-8b,correct,-2.0,1.000,no
+banglish_google,llama3.1-8b,incorrect,0.6,1.000,no
+banglish_google,qwen2.5-3b,correct,-3.6,0.136,no
+banglish_google,qwen2.5-3b,incorrect,-0.8,1.000,no
+banglish_messy_google,llama3.1-8b,correct,-8.0,<0.001,yes
+banglish_messy_google,llama3.1-8b,incorrect,8.8,<0.001,yes
+banglish_messy_google,qwen2.5-3b,correct,-11.4,<0.001,yes
+banglish_messy_google,qwen2.5-3b,incorrect,4.6,0.111,no
+banglish_qwen,llama3.1-8b,correct,-40.6,<0.001,yes
+banglish_qwen,llama3.1-8b,incorrect,13.4,<0.001,yes
+banglish_qwen,qwen2.5-3b,correct,-36.0,<0.001,yes
+banglish_qwen,qwen2.5-3b,incorrect,-4.2,0.802,no
+english_direct,llama3.1-8b,correct,-4.6,0.226,no
+english_direct,llama3.1-8b,incorrect,0.4,1.000,no
+english_direct,qwen2.5-3b,correct,-8.2,0.003,yes
+english_direct,qwen2.5-3b,incorrect,1.8,1.000,no
+english_translated,llama3.1-8b,correct,-2.2,0.973,no
+english_translated,llama3.1-8b,incorrect,-0.6,1.000,no
+english_translated,qwen2.5-3b,correct,-2.0,1.000,no
+english_translated,qwen2.5-3b,incorrect,-0.8,1.000,no

@@ -1,0 +1,8 @@
+﻿run,recall@1,recall@3,recall@5,recall@10,mrr@10
+bangla,0.728,0.926,0.948,0.978,0.829
+banglish_google,0.702,0.916,0.938,0.974,0.8103
+english_translated,0.71,0.92,0.938,0.97,0.8125
+banglish_messy_google,0.688,0.888,0.928,0.962,0.7918
+english_direct,0.614,0.816,0.884,0.942,0.7288
+banglish_qwen,0.444,0.624,0.674,0.75,0.5454
+banglish_direct,0.196,0.31,0.38,0.456,0.2735

@@ -1,0 +1,20 @@
+{
+  "bangla/llama3.1-8b": {
+    "run": "bangla",
+    "model_folder": "llama3.1-8b",
+    "n": 100,
+    "dataset_errors": 0,
+    "invalid_labels": 0,
+    "label_agreement": 0.89,
+    "label_kappa": 0.6723
+  },
+  "bangla/qwen2.5-3b": {
+    "run": "bangla",
+    "model_folder": "qwen2.5-3b",
+    "n": 100,
+    "dataset_errors": 0,
+    "invalid_labels": 0,
+    "label_agreement": 0.82,
+    "label_kappa": 0.6795
+  }
+}

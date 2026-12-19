@@ -1,0 +1,11 @@
+{
+  "judge_model": "gpt-4.1-mini",
+  "model_versions": "gpt-4.1-mini-2025-04-14",
+  "check_support": false,
+  "fingerprints": {
+    "correctness": "ce8961271e9c",
+    "support": "b79570627027"
+  },
+  "correctness_prompt": "You are checking answers to a Bangla quiz.\n\nQuestion: {question}\nAccepted correct answer(s): {golds}\nStudent answer: {pred}\n\nChoose exactly one label:\nCORRECT - same meaning as an accepted answer. Ignore digit style (1998 vs ১৯৯৮), spelling variants, and extra words like সালে.\nPARTIAL - right but incomplete (for example the year but not the full date asked for).\nINCORRECT - wrong, made up, answers a different question, or adds false facts.\nABSTAINED - the student said they do not know (জানি না).\n\nReply with only the label.",
+  "support_prompt": null
+}

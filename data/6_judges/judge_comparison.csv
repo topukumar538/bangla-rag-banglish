@@ -1,0 +1,12 @@
+﻿checker,test_set,reference,n,unparsed,accuracy,precision_halluc,recall_halluc,f1_halluc,kappa_vs_reference,usd_per_1000_checks,seconds_per_check
+gpt-oss-120b (Groq),human_set,human,154,0,0.9675,0.9375,0.7895,0.8571,0.839,0.0,0.4343
+gpt-4.1-mini,human_set,human,154,0,0.9545,0.9286,0.6842,0.7879,0.7631,0.3433,0.5864
+banglabert detector (seed43),human_set,human,154,0,0.8247,0.3,0.3158,0.3077,0.2074,0.0,0.0068
+banglabert detector (seed44),human_set,human,154,0,0.8766,0.5,0.1579,0.24,0.1922,0.0,0.0068
+banglabert detector (seed42),human_set,human,154,0,0.8506,0.3,0.1579,0.2069,0.1331,0.0,0.0068
+word-overlap rule,human_set,human,154,0,0.8571,0.2857,0.1053,0.1538,0.0936,0.0,0.0013
+gpt-oss-120b (Groq),test,GPT-4.1 mini,300,0,0.89,0.8286,0.7342,0.7785,0.7057,0.0,0.6075
+banglabert detector (seed44),test,GPT-4.1 mini,300,0,0.7833,0.5946,0.557,0.5752,0.43,0.0,0.0068
+banglabert detector (seed42),test,GPT-4.1 mini,300,0,0.7467,0.5176,0.557,0.5366,0.3626,0.0,0.0068
+banglabert detector (seed43),test,GPT-4.1 mini,300,0,0.6933,0.4356,0.557,0.4889,0.2745,0.0,0.0068
+word-overlap rule,test,GPT-4.1 mini,300,0,0.7133,0.1818,0.0253,0.0444,-0.0213,0.0,0.0012

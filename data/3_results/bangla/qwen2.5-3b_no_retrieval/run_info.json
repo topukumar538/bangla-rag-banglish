@@ -1,0 +1,33 @@
+{
+  "fingerprint": "019b77348fa5",
+  "settings": {
+    "run": "bangla",
+    "question_col": "question",
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "load_4bit": false,
+    "mode": "no_retrieval",
+    "system_prompt": "Answer the question from your own knowledge. Reply in Bangla with a short answer, a few words only. If you do not know the answer, reply: জানি না",
+    "embed_model": null,
+    "passages_hash": null,
+    "top_k": 0,
+    "max_new_tokens": 64,
+    "sample_size": 500,
+    "seed": 42
+  },
+  "environment": {
+    "gpu": "Tesla T4",
+    "libraries": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "sentence-transformers": "5.7.0",
+      "faiss-cpu": "1.16.1",
+      "bitsandbytes": "0.50.2",
+      "accelerate": "1.16.0",
+      "datasets": "5.0.1",
+      "openai": "2.54.0",
+      "pandas": "2.2.3",
+      "numpy": "2.4.6"
+    },
+    "saved_at_utc": "2026-12-08T19:45:35+00:00"
+  }
+}
