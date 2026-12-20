@@ -30,7 +30,8 @@ Bangla-script questions only. This work tests what happens with the other forms,
 | English → Bangla | the English translated back to Bangla with Google Translate |
 
 **How answers were graded**
-- GPT-4.1 mini labelled all 8,000 answers as CORRECT, PARTIAL, INCORRECT or ABSTAINED.
+- All 8,000 answers were labelled CORRECT, PARTIAL, INCORRECT or ABSTAINED: by GPT-4.1 mini, except answers that
+  say "জানি না" (I don't know), which are labelled ABSTAINED by a simple rule.
 - I checked its labels by hand on 200 answers: it agreed with me on 89% of Llama's answers and 82% of Qwen's.
 - An INCORRECT answer counts as a hallucination.
 
@@ -40,7 +41,7 @@ whether GPT-4.1 mini's verdicts change during a long chat.
 
 ## Main results
 
-**1. Banglish breaks search, and converting it with a keyboard tool fixes it.** This is the share of questions
+**1. Banglish breaks search, and converting it with a keyboard tool recovers most of the loss.** This is the share of questions
 where the right passage was among the 3 the model read (Recall@3):
 
 | Question form | Recall@3 |
@@ -52,6 +53,7 @@ where the right passage was among the 3 the model read (Recall@3):
 | English (direct) | 81.6% |
 | Banglish → Qwen | 62.4% |
 | Banglish (direct) | 31.0% |
+| Messy Banglish (direct), search only | 30.6% |
 
 **2. The answers follow the search.** Correct and incorrect answers, as labelled by GPT-4.1 mini (500 questions):
 
@@ -67,7 +69,9 @@ where the right passage was among the 3 the model read (Recall@3):
 | Bangla, no passages | 20.2% | 38.8% | 5.8% | 60.0% |
 
 Paired McNemar tests with Holm correction compare each form with Bangla for the same model:
-- Banglish → Google and English → Bangla are **not significantly different** from Bangla, for either model.
+- Banglish → Google and English → Bangla are **not significantly different** from Bangla after Holm correction,
+  for either model. This does not mean they are equal: after Google conversion Qwen loses 3.6 points of correct
+  answers (95% CI −6.2 to −1.0), a small loss that does not survive the correction for 28 tests.
 - Direct Banglish and the Qwen converter lose correct answers significantly, for both models.
 
 **3. A small detector is fast but weak, and LLM judges work well.** These are the results on 154 hand-labelled
@@ -200,7 +204,8 @@ changing only `RUN` and `QUESTION_COL`.
 ### `data/3_results/<form>/`
 
 Forms: `bangla`, `banglish_direct`, `banglish_google`, `banglish_messy_google`, `banglish_qwen`,
-`english_direct`, `english_translated`. Each form has the following.
+`english_direct`, `english_translated`, plus `banglish_messy` (messy Banglish searched directly; search only,
+so it has `1_search/` but no answers). Each form has the following.
 
 - `1_search/ranks_sample500.csv`: the rank (1-10) of the gold passage for each question. It is empty if the
   passage was not in the top 10.

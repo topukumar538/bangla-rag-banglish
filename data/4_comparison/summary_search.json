@@ -98,5 +98,15 @@
     "recall@5": 0.956,
     "recall@10": 0.9764,
     "mrr@10": 0.8393
+  },
+  "banglish_messy_sample500": {
+    "run": "banglish_messy",
+    "subset": "sample",
+    "n": 500,
+    "recall@1": 0.176,
+    "recall@3": 0.306,
+    "recall@5": 0.372,
+    "recall@10": 0.448,
+    "mrr@10": 0.2577
   }
 }
